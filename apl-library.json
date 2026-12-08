@@ -1,0 +1,20 @@
+{
+  "name": "viol",
+  "package": "viol",
+  "version": "1.0.0",
+  "title": "مكتبة viol — مكتبة viol للغة APL للغة APL",
+  "description": "مكتبة viol للغة APL. كلمات عربية للغة APL تلف حزمة viol.",
+  "entry": "viol_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "viol"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "viol"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-viol"
+}
