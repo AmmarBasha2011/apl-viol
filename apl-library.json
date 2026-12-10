@@ -3,7 +3,7 @@
  "package": "viol",
  "version": "1.0.0",
  "title": "مكتبة viol للغة APL",
- "description": "مكتبة viol للغة APL. كلمات عربية للغة APL تلف حزمة viol.",
+ "description": "بناء تطبيقات ويب فوق Flask وHTMX بأسماء عربية: المكوّنات والخدمة.",
  "entry": "viol_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
